@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090912">
+  <meta name="description" content="NakanOS — Linux-система с собственным подходом, понятной архитектурой и контролем над системой.">
+  <title>NakanOS — своя система, свой подход</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NakanOS — на главную">
+      <span class="brand-mark">N</span>
+      <span>NakanOS</span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="navigation" aria-label="Главная навигация">
+      <a href="#features">Возможности</a>
+      <a href="#editions">Редакции</a>
+      <a href="#about">О системе</a>
+      <a href="#roadmap">Планы</a>
+      <a class="nav-github" href="https://github.com/mell-real/nakanos" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> Linux-дистрибутив · x86_64</div>
+        <h1>Твоя система.<br><span>Твои правила.</span></h1>
+        <p class="hero-lead">NakanOS — самостоятельный Linux-дистрибутив со своим оформлением, системными решениями и открытой разработкой.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/mell-real/nakanos" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a class="button button-quiet" href="#about">Узнать о проекте <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i> Основа — Alpine Linux</span>
+          <span><i></i> Архитектура x86_64</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="hero-mascot" src="assets/naku-mascot.png" alt="Naku — маскот NakanOS">
+      </div>
+      <div class="hero-scroll"><span></span> Листай, чтобы узнать больше</div>
+    </section>
+
+    <section class="ticker" aria-label="Принципы проекта">
+      <div class="ticker-track">
+        <span>СВОБОДА НАСТРОЙКИ</span><b>✳</b><span>ПОНЯТНАЯ ОСНОВА</span><b>✳</b><span>СОБСТВЕННЫЙ ПОДХОД</span><b>✳</b><span>КОНТРОЛЬ НАД СИСТЕМОЙ</span><b>✳</b>
+        <span>СВОБОДА НАСТРОЙКИ</span><b>✳</b><span>ПОНЯТНАЯ ОСНОВА</span><b>✳</b><span>СОБСТВЕННЫЙ ПОДХОД</span><b>✳</b><span>КОНТРОЛЬ НАД СИСТЕМОЙ</span><b>✳</b>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="features">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">01 / Философия</div>
+          <h2>Не просто ещё один<br><span>дистрибутив.</span></h2>
+        </div>
+        <p>NakanOS — отдельный проект со своим именем, системными настройками и направлением развития.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-icon">⌘</div>
+          <div class="feature-number">01</div>
+          <h3>Контроль</h3>
+          <p>Понятная структура системы и возможность разбираться в том, что происходит внутри.</p>
+          <div class="card-line"></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◈</div>
+          <div class="feature-number">02</div>
+          <h3>Собственная идентичность</h3>
+          <p>Название, оформление и системные сообщения NakanOS — единый узнаваемый стиль.</p>
+          <div class="card-line"></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⟡</div>
+          <div class="feature-number">03</div>
+          <h3>Минимальная основа</h3>
+          <p>В основе системы Alpine Linux, а пакеты устанавливаются через apk.</p>
+          <div class="card-line"></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">↗</div>
+          <div class="feature-number">04</div>
+          <h3>Открытая разработка</h3>
+          <p>Исходный код и изменения проекта доступны в публичном репозитории.</p>
+          <div class="card-line"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section editions-section" id="editions">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">02 / Редакции</div>
+            <h2>Одна основа.<br><span>Разные задачи.</span></h2>
+          </div>
+          <p>Планируются две редакции NakanOS. Состав и готовность компонентов будут уточняться по мере разработки.</p>
+        </div>
+        <div class="edition-grid">
+          <article class="edition-card desktop-card">
+            <div class="edition-top"><span class="edition-label">01 / WORKSTATION</span><span class="edition-symbol">▧</span></div>
+            <h3>Desktop</h3>
+            <p>Редакция для повседневной работы, приложений и графического интерфейса.</p>
+            <ul>
+              <li>LXQt / Openbox</li>
+              <li>Инструменты для повседневной работы</li>
+              <li>Настраиваемая система</li>
+            </ul>
+            <span class="edition-state"><i></i> В разработке</span>
+          </article>
+          <article class="edition-card server-card">
+            <div class="edition-top"><span class="edition-label">02 / INFRASTRUCTURE</span><span class="edition-symbol">⌁</span></div>
+            <h3>Server</h3>
+            <p>Компактная редакция для серверных задач и самостоятельной настройки окружения.</p>
+            <ul>
+              <li>Консольная среда</li>
+              <li>Сервисный менеджер dinit</li>
+              <li>Управление пакетами apk</li>
+            </ul>
+            <span class="edition-state"><i></i> В разработке</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap about-section" id="about">
+      <div class="about-visual">
+        <div class="fetch-window">
+          <div class="fetch-title"><span class="fetch-prompt">naku@nakanos</span><span>~$ fastfetch</span><span class="fetch-controls">● ● ●</span></div>
+          <div class="fetch-body">
+            <img class="fetch-mascot" src="assets/naku-fastfetch-mascot.png" alt="Фиолетовый ANSI-портрет Наки из Fastfetch">
+            <div class="fetch-info">
+              <div class="fetch-heading"><span class="fetch-rule"></span><b>Fastfetch</b><span class="fetch-rule"></span></div>
+              <div class="fetch-brand">Nakan<span>OS</span></div>
+              <div class="fetch-tagline">-- Lightweight. Simple. Yours. --</div>
+              <div class="fetch-rule"></div>
+              <div class="fetch-row"><span>◆ OS:</span><b>NakanOS 3.25</b></div>
+              <div class="fetch-row"><span>▣ Kernel:</span><b>Linux 7.3.11-0-lts</b></div>
+              <div class="fetch-row"><span>⚙ Uptime:</span><b>2 mins</b></div>
+              <div class="fetch-row"><span>▤ Packages:</span><b>142 (apk)</b></div>
+              <div class="fetch-row"><span>▣ Shell:</span><b>sh 1.25.0</b></div>
+              <div class="fetch-row"><span>▣ Resolution:</span><b>1680x1024</b></div>
+              <div class="fetch-row"><span>▣ DE:</span><b>LXQt</b></div>
+              <div class="fetch-row"><span>◉ Theme:</span><b>NakanOS Purple</b></div>
+              <div class="fetch-row"><span>⚙ CPU:</span><b>AMD Ryzen 5 3400G</b></div>
+              <div class="fetch-row"><span>▰ Memory:</span><b>960 MiB / 2048 MiB</b></div>
+              <div class="fetch-swatches"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="fetch-footer"><span>naku@nakanos:~$</span><span>▰</span></div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow">03 / Под капотом</div>
+        <h2>Снаружи —<br><span>NakanOS.</span><br>В основе — Alpine.</h2>
+        <p>У NakanOS собственная системная идентичность, но проект не скрывает технологическую основу. Базой выбран Alpine Linux — лёгкий дистрибутив, на котором собирается система.</p>
+        <a class="text-link" href="https://github.com/mell-real/nakanos" target="_blank" rel="noreferrer">Изучить исходный код <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">04 / Развитие</div>
+            <h2>Путь только<br><span>начинается.</span></h2>
+          </div>
+          <p>Проект находится в активной разработке. Ниже — направления работы, а не обещание сроков релиза.</p>
+        </div>
+        <div class="roadmap-list">
+          <div class="roadmap-item"><span class="roadmap-index">01</span><div><h3>Надёжная загрузка</h3><p>Проверка загрузчика, initramfs и запуска системы на виртуальных машинах.</p></div><span class="roadmap-status">В работе</span></div>
+          <div class="roadmap-item"><span class="roadmap-index">02</span><div><h3>Системная идентичность</h3><p>Единое оформление, hostname, MOTD и информация Fastfetch.</p></div><span class="roadmap-status">В работе</span></div>
+          <div class="roadmap-item"><span class="roadmap-index">03</span><div><h3>Desktop-окружение</h3><p>Настройка LXQt и оконного менеджера для Desktop-редакции.</p></div><span class="roadmap-status">Планируется</span></div>
+          <div class="roadmap-item"><span class="roadmap-index">04</span><div><h3>Публичные сборки</h3><p>Проверенные ISO-образы и инструкции по установке и тестированию.</p></div><span class="roadmap-status">Планируется</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-orb"></div>
+      <div class="eyebrow">NAKANOS / OPEN DEVELOPMENT</div>
+      <h2>Система создаётся<br><span>не по шаблону.</span></h2>
+      <p>Следи за разработкой, изучай исходный код и участвуй в развитии проекта.</p>
+      <a class="button button-primary" href="https://github.com/mell-real/nakanos" target="_blank" rel="noreferrer">Перейти на GitHub <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="#home"><span class="brand-mark">N</span><span>NakanOS</span></a>
+    <span class="footer-note">Самостоятельный проект на базе Alpine Linux.</span>
+    <span class="copyright">© <span id="year"></span> NakanOS</span>
+  </footer>
+</body>
+</html>
